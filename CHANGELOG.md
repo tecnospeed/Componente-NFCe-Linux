@@ -1,3 +1,12 @@
+﻿**Novidade v2.1.0.4**
+**Novidades**
+
+- [#37088](http://odoo.tecnospeed.local/odoo/project/40/tasks/37088) Incluído suporte aos novos campos do Simples Nacional na emissão de NFC-e (modelo 65), conforme a NT 2026.005 v1.00.
+
+**Correções**
+
+- [#37508](http://odoo.tecnospeed.local/odoo/project/40/tasks/37508) Corrigida a validação de licença do NFCe Linux para permitir clientes em trial, manter a tolerância offline com cache válido e apresentar o motivo de bloqueio informado pela API.
+
 **Novidades v2.1.0.3**
 * [ODSML-36868](http://odoo.tecnospeed.local/odoo/project/40/tasks/36868) - NT 2026.006 - Adequado o XML da NFC-eGO para receber os dados de vinculacao da transacao de pagamento previstos na NT 2026.006.
 * [ODSML-36867](http://odoo.tecnospeed.local/odoo/project/40/tasks/36867) - NT 2026.006 - Implementados os eventos para vincular e cancelar transacoes de pagamento em NFC-eGO autorizada, garantindo adequacao a NT 2026.006.
